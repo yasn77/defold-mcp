@@ -1,8 +1,8 @@
 # Tool and task management for defold-mcp.
 
 [tools]
-python = "3.14.10"
-uv = "0.13.7"
+python = "3.15.3"
+uv = "0.14.0"
 
 [tasks.setup]
 description = "Create the uv virtualenv and install the package with dev extras."
