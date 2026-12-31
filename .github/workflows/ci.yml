@@ -29,7 +29,7 @@ jobs:
         # Installs python 3.14.10 and uv 0.13.7 from mise.toml. `install` is
         # mise-action's default; it is stated here so the dependency on the
         # repository's tool pins is explicit.
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
         with:
           install: true
 
@@ -45,7 +45,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install the pinned toolchain
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
         with:
           install: true
 
@@ -79,7 +79,7 @@ jobs:
           key: defold-toolchain-1.14.1-${{ runner.os }}
 
       - name: Install the pinned toolchain
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
         with:
           install: true
 
@@ -119,7 +119,7 @@ jobs:
 
       - name: Install the pinned toolchain
         # Only the probe needs an interpreter here; the image brings its own.
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
         with:
           install: true
 
